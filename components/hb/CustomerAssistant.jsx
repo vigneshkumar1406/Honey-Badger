@@ -44,7 +44,7 @@ export default function CustomerAssistant() {
   return (
     <div className="fixed bottom-5 right-5 z-[60]">
       {open && (
-        <section className="mb-3 flex h-[min( min(620px, calc(100dvh - 110px)), 560px)] w-[min( calc(100vw - 28px), 370px)] flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xl" aria-label="Honey Badger customer assistant">
+        <section style={{ height: "min(560px, calc(100dvh - 110px))", width: "min(370px, calc(100vw - 28px))" }} className="mb-3 flex flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xl" aria-label="Honey Badger customer assistant">
           <header className="flex items-center justify-between bg-neutral-950 px-4 py-3 text-white">
             <div className="flex items-center gap-3">
               <span className="grid h-10 w-10 place-items-center rounded-full bg-orange-500"><Bot size={22}/></span>
