@@ -3,6 +3,7 @@ import { CartProvider } from "@/lib/cart-context";
 import Header from "@/components/hb/Header";
 import Footer from "@/components/hb/Footer";
 import WhatsAppButton from "@/components/hb/WhatsAppButton";
+import CustomerAssistant from "@/components/hb/CustomerAssistant";
 
 export const metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
@@ -33,6 +34,7 @@ export default function RootLayout({ children }) {
           {children}
           <Footer />
           <WhatsAppButton />
+          <CustomerAssistant />
         </CartProvider>
       </body>
     </html>
